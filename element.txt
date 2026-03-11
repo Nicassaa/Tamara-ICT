@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Element Selector</title>
+
+<style>
+body {background: #EDE4FF;
+font-family: Arial;
+color: #3E1E68;
+padding: 25px;
+text-align: center;}
+
+h1 {color: #5D3FD3;}
+
+p {color: #4B2E83;
+line-height: 1.6;
+font-size: 16px;}
+
+.content-box { background: #D8B4FE;
+padding: 15px;
+border-radius: 10px;
+width: 90%;
+max-width: 600px;
+margin: 20px auto;}
+
+.button {display: block;
+background: #FF875F;
+color: white;
+text-decoration: none;
+border-radius: 10px;
+padding: 10px;
+width: 200px;
+margin: 10px auto;}
+  </style>
+<style type="text/css" id="operaUserStyle"></style>
+</head>
+
+<body>
+<h1>Element Selector</h1>
+<div class="content-box">
+<p>This is a paragraph styled by the <b>element selector</b> (p { ... }).</p>
+<p>All &lt;p&gt; tags on this page use the same style.</p>
+  </div>
+<a href="element.txt" class="button" target="_blank">View my Txt file</a>
+<a href="LessonICT(5).html" class="button">Back</a>
+</body>
+</html>
+
+
+
+
+

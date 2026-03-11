@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<title> Guess who? </title>
+</head>
+
+<body style="background-color:#FFD9D9; display:flex; justify-content:center; align-items:center; height:100vh;
+ margin:0; text-align:center; font-family:Arial;">
+
+<div style="background-color:#FFF8F0; width:700px; padding:20px; border-radius:10px;">
+
+<h1 style="font-family:DejaVu Sans Mono;">Hello And Welcome</h1>
+
+<p style="font-family:DejaVu Sans Mono; font-size: 50px;">Tamara Nikka Barlis</p>
+<p style="font-family:DejaVu Sans Mono; font-size: 40px;"> 9- FAITH </p>
+
+<div style="background-color:#E8A0BF; height:250px; width:670px; padding:20px; border-radius:10px;">
+<p style="font-family:DejaVu Sans Mono; font-size:80px; color:#FFD9D9;"> MY E-PORTFOLIO </p>
+</div>
+<br>
+<br>
+<!-- This is the NEXT button that links to another page -->
+<a href="Nextpage1.html" style="background-color:#FF875F; color:white; padding:10px 20px; border-radius:20px; display:inline-block;">Continue</a>
+
+
+
+<p style="font-size:50px;">🐱 😺 😻 😸 😺</p>
+</div>
